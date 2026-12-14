@@ -11,7 +11,7 @@
 I am a Full Stack Developer and Hardware Technician currently pursuing AI Engineering at the AMD Developer Academy. I run technical ventures under **Lapis Forge** and **JP's Tech Garage**, focusing on containerized deployments, local AI pipelines, and MERN stack applications. 
 
 - 🚀 **Currently building:** **Project ForgeBot** — a modular, local AI companion featuring a Live2D avatar, utilizing Ollama and ChromaDB, running via Docker on a Lenovo ThinkCentre M720q.
-- 💼 **Currently working:** Assistant Manager & Repair Technician at uBreakiFix, alongside freelance full-stack development on Upwork.
+- 💼 **Currently working:** Field Service Technician at Rivian, alongside freelance full-stack development on Upwork.
 - ⚡ **Fun fact:** I can microsolder a motherboard just as easily as I can deploy a Dockerized Next.js matrix on an Oracle Cloud VM.
 
 ---
